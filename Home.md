@@ -8,3 +8,5 @@
 ### Strutture
 * [[Ticket]]
 * [[OcrResult]]
+* [[Settings]]
+* [[PermissionHandler]]
