@@ -1,6 +1,7 @@
 ## Regole
 [[Stile Codice]]
 ## Architettura
+[Mappa](https://drive.google.com/open?id=1o7aK-EyBlLh5ldjy5j4hJAbbDqEdyBSIqPJbDcNGBzk)
 ### Componenti
 * [[ImageProcessor]]
 * [[DataAnalyzer]]
