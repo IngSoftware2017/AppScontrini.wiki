@@ -6,7 +6,7 @@
 * Campi (variabili di istanza): camelCase
 * Elementi interfaccia: underscore_lowercase
 * Costanti: UNDERSCORE_UPPERCASE
-* (Chiavi: <code>MY_SETTING_<b>KEY</b> = "my <b>_s</b>etting";</code>) facoltativo
+* (Chiavi: <code>MY_SETTING_<b>KEY</b> = "my<b>_s</b>etting";</code>) facoltativo
 
 ### Altre regole
 * Usare acronimi e abbreviazioni solo se il significato del nome resta comprensibile 
