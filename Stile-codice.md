@@ -6,7 +6,7 @@
 * Campi (variabili di istanza): camelCase
 * Elementi interfaccia: underscore_lowercase
 * Costanti: UNDERSCORE_UPPERCASE
-* (Chiavi: <code>MY_SETTING_ **KEY** = "my **_s** etting";</code>) facoltativo
+* (Chiavi: `MY_SETTING_<b>KEY</b> = "my **_s** etting";`) facoltativo
 
 ### Altre regole
 * Usare acronimi e abbreviazioni solo se il significato del nome resta comprensibile 
@@ -29,7 +29,7 @@
 * Eliminare parti ridondanti dai nomi, es: <code>myEngine.start ~~Engine~~ ();</code>
 * Evitare metodi/classi troppo corpose, suddividendoli piuttosto in funzioni più piccole e mirate
 * All’interno delle classi lambda di java e nelle classi interne, sui riferimenti a metodi e campi appartenenti alla classe padre, specificare la classe padre. Es:
-<pre lang="java"><code>
+<pre lang="java">
 Class MyClass
 {
 	String myVar;
@@ -44,4 +44,4 @@ Class MyClass
 		});
 	}
 }
-</code></pre>
+</pre>
