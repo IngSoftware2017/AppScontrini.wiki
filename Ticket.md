@@ -27,7 +27,7 @@ Data dello scontrino.
 public Date date;
 ```
 
-### date
+### amount
 Importo dello scontrino.
 ```
 public BigDecimal amount;
