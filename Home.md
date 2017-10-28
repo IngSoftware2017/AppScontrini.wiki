@@ -4,9 +4,9 @@
 ### Componenti
 * [[ImageProcessor]]
 * [[DataAnalyzer]]
+* [[Settings]]
+* [[PermissionHandler]]
 
 ### Strutture
 * [[Ticket]]
 * [[OcrResult]]
-* [[Settings]]
-* [[PermissionHandler]]
