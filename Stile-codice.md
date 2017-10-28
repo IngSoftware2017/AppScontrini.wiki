@@ -32,16 +32,16 @@
 <pre lang="java">
 Class MyClass
 {
-	String myVar;
+    String myVar;
 
-	void myMethod()
-	{
-		setEventListener(new Event {
-			onEvent()
-			{
-				MyClass.this.myVar = "hello";
-			}
-		});
-	}
+    void myMethod()
+    {
+        setEventListener(new Event {
+            onEvent()
+            {
+                MyClass.this.myVar = "hello";
+            }
+        });
+    }
 }
 </pre>
