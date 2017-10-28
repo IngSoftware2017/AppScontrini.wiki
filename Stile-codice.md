@@ -6,7 +6,7 @@
 * Campi (variabili di istanza): camelCase
 * Elementi interfaccia: underscore_lowercase
 * Costanti: UNDERSCORE_UPPERCASE
-* (Chiavi: MY_SETTING**_KEY** = “my**_s**etting”;) facoltativo
+* (Chiavi: MY_SETTING **_KEY** = “my **_s** etting”;) facoltativo
 
 ### Altre regole
 * Usare acronimi e abbreviazioni solo se il significato del nome resta comprensibile 
@@ -26,7 +26,7 @@
 ## Regole facoltative
 * Ogni nome di variabile deve contenere qualche informazione sulla stessa.
 * Se il nome della variabile non dà abbastanza informazioni, commentare una breve spiegazione
-* Eliminare parti ridondanti dai nomi, es: myEngine.start~~Engine~~();
+* Eliminare parti ridondanti dai nomi, es: myEngine.start ~~Engine~~ ();
 * Evitare metodi/classi troppo corpose, suddividendoli piuttosto in funzioni più piccole e mirate
 * All’interno delle classi lambda di java e nelle classi interne, sui riferimenti a metodi e campi appartenenti alla classe padre, specificare la classe padre. Es:
 ```
