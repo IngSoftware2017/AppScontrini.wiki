@@ -1,4 +1,3 @@
-# Documentazione
 ## Regole
 [[Stile Codice]]
 ## Architettura
