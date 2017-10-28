@@ -26,7 +26,7 @@
 ## Regole facoltative
 * Ogni nome di variabile deve contenere qualche informazione sulla stessa.
 * Se il nome della variabile non dà abbastanza informazioni, commentare una breve spiegazione
-* Eliminare parti ridondanti dai nomi, es: <code>myEngine.start<strike>Engine</strike>();</code>
+* Eliminare parti ridondanti dai nomi, es: <code>myEngine.start<s>Engine</s>();</code>
 * Evitare metodi/classi troppo corpose, suddividendoli piuttosto in funzioni più piccole e mirate
 * All’interno delle classi lambda di java e nelle classi interne, sui riferimenti a metodi e campi appartenenti alla classe padre, specificare la classe padre. Es:
 <pre lang="java">
