@@ -12,7 +12,7 @@
 * Usare acronimi e abbreviazioni solo se il significato del nome resta comprensibile 
 
 ## Commenti
-* Nel commento javadoc, aggiungere il tag @author con i nomi di chi ha contribuito al singolo metodo/classe.
+* Nel commento javadoc, aggiungere il tag `@author` con i nomi di chi ha contribuito al singolo metodo/classe.
 
 ## Allineamento
 * Mantenere il codice allineato e indentato in modo da essere leggibile.
