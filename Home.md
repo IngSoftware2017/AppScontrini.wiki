@@ -1,11 +1,11 @@
 # Documentazione
 ## Regole
-
+[[Stile Codice]]
 ## Architettura
 ### Componenti
-ImageProcessor  
-DataAnalyzer  
+* [[ImageProcessor]]
+* [[DataAnalyzer]]
 
 ### Strutture
-Ticket  
-OcrResult  
+* [[Ticket]]
+* [[OcrResult]]
