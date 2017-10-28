@@ -1,18 +1,17 @@
-Struttura contenente i dati relativi ad un singolo scontrino.
+Struttura contenente i dati relativi ad un singolo scontrino.  
 [Codice](ing_sw/common/Ticket.java)
 
 ## Campi
 ### ID
-Identificatore.  
-NB: non modificare al di fuori della classe che implementa IDatabase.
+Identificatore.
 ```
 public int ID;
 ```
 
 ### fileURI
-URI associato alla foto dello scontrino (puo' essere un percorso locale o remoto).
+URI associato alla foto dello scontrino.
 ```
-public URI getFileURI;
+public URI fileURI;
 ```
 
 ### title
