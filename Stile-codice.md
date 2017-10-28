@@ -6,7 +6,7 @@
 * Campi (variabili di istanza): camelCase
 * Elementi interfaccia: underscore_lowercase
 * Costanti: UNDERSCORE_UPPERCASE
-* (Chiavi: MY_SETTING **_KEY** = “my **_s** etting”;) facoltativo
+* (Chiavi: `MY_SETTING_**KEY** = "my **_s** etting";`) facoltativo
 
 ### Altre regole
 * Usare acronimi e abbreviazioni solo se il significato del nome resta comprensibile 
