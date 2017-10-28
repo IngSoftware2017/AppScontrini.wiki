@@ -39,10 +39,9 @@ Class MyClass
 		setEventListener(new Event {
 			onEvent()
 			{
-				MyClass.this.myVar = “hello”;
+				MyClass.this.myVar = "hello";
 			}
-			});
-		}
+		});
 	}
 }
 ```
