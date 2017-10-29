@@ -2,19 +2,19 @@
 ### Aggiungi Foto
 Aggiungi un frame dello scontrino alla queue per l'elaborazione.
 ```
-void addImage(Bitmap bitmap);
+void addImage(@NonNull Bitmap bitmap);
 ```
 
 ### Ritorno informazioni estratte
 Dopo questa chiamata, la queue interna viene svuotata.
 ```
-void getResults(OnOcrResultReadyListener resultCallback);
+void getResults(@NonNull OnOcrResultReadyListener resultCallback);
 ```
 
 ### Richiedi scontrino
 Ottieni scontrino a partire dai dati contenuti in OcrResults.
 ```
-void getTicket(OcrResult result, OnTicketReadyListener ticketCallback);
+void getTicket(@NonNull OcrResult result, @NonNull OnTicketReadyListener ticketCallback);
 ```
 
 
@@ -23,7 +23,7 @@ void getTicket(OcrResult result, OnTicketReadyListener ticketCallback);
 ```
 public interface OnOcrResultReadyListener
 {
-    void onOcrResultReady(OcrResult result);
+    void onOcrResultReady(@NonNull OcrResult result);
 }
 ```
 
@@ -31,6 +31,6 @@ public interface OnOcrResultReadyListener
 ```
 public interface OnTicketReadyListener
 {
-    void onTicketReady(Ticket ticket);
+    void onTicketReady(@NonNull Ticket ticket);
 }
 ```
