@@ -2,7 +2,7 @@
 ### Aggiungi Foto
 Aggiungi un frame dello scontrino alla queue per l'elaborazione.
 ```
-void addImage(@NonNull Bitmap bitmap);
+void addFrame(@NonNull Bitmap bitmap);
 ```
 
 ### Ritorno informazioni estratte
