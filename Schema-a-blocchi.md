@@ -19,4 +19,4 @@
 
 
 ## D) Archivio informazioni 
-* Richiesta info a **B**
+* Richiesta info a **C**
