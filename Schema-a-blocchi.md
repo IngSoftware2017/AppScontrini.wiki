@@ -16,6 +16,7 @@
 ## C) Estraggo info dalla foto(OCR)
 * Estrazione foto dall'archivio 
 * Estazione info da una foto
+* Regolazione immagine(Contrasto, rotazione)
 
 
 ## D) Archivio informazioni 
