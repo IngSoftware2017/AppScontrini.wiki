@@ -11,3 +11,6 @@
 ### Strutture
 * [[Ticket]]
 * [[OcrResult]]
+
+## Schema a blocchi
+[[Schema a blocchi]]
