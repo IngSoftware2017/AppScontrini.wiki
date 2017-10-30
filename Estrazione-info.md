@@ -20,7 +20,7 @@ void addFrame(@NonNull Bitmap frame);
 ```
 
 ### Ritorno informazioni estratte
-Ottieni l'oggetto OcrResult a partire da tutti i frame aggiunti precedentemente a questa chiamata e sucessivi all'ultima chiamata di getResults.
+Ottieni l'oggetto OcrResult a partire da tutti i frame aggiunti precedentemente a questa chiamata e sucessivi all'ultima chiamata di getOcrResults.
 Dopo questa chiamata, la queue interna viene svuotata.
 ```
 void getOcrResult(@NonNull OnOcrResultReadyListener resultCallback);
