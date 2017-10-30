@@ -17,7 +17,7 @@ textView.post(new Runnable() {
 ### Aggiungi Foto
 Aggiungi un frame dello scontrino alla queue per l'elaborazione.
 ```
-void addFrame(@NonNull Bitmap bitmap);
+void addFrame(@NonNull Bitmap frame);
 ```
 
 ### Ritorno informazioni estratte
