@@ -1,6 +1,6 @@
 ## Principio di funzionamento
 Questo componente utilizza un thread interno per processare le foto ed estrarre le informazioni.  
-Quando viene chiamato addFrame(frame), il frame viene inserito in una queue, che verra' estratto  ed elaborato dal thread interno il prima possibile.  
+Quando viene chiamato addFrame(frame), il frame viene inserito in una queue, che verra' estratto ed elaborato dal thread interno il prima possibile.  
 getOcrResult informa il thread interno che deve generare le informazioni ocr, in piu' accetta un callback che (al momento oppurtuno) verra' chiamato dal thread interno per eseguire il codice del componente chiamante (ad esempio per salvare le info o mostrarle a schermo).  
 Tutti i metodi ritornano appena possibile senza bloccare il metodo chiamante.  
 **NB per il componente UI:** per modificare la UI al di fuori del thread principale, si deve usare il metodo post della classe View. Es:
@@ -21,7 +21,6 @@ void addFrame(@NonNull Bitmap frame);
 
 ### Ritorno informazioni estratte
 Ottieni l'oggetto OcrResult a partire da tutti i frame aggiunti precedentemente a questa chiamata e sucessivi all'ultima chiamata di getOcrResults.
-Dopo questa chiamata, la queue interna viene svuotata.
 ```
 void getOcrResult(@NonNull OnOcrResultReadyListener resultCallback);
 ```
