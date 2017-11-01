@@ -33,8 +33,10 @@ void getOcrResult(@NonNull OnOcrResultReadyListener resultCallback);
 Ottieni un [[Ticket]] a partire dai dati contenuti in `result`.  
 **Precondizioni:** `result`, `ticketCallback` non devono essere null.  
 **Postcondizioni:** il parametro `ticket` di `OnTicketReadyListener.onTicketReady` non e' null e di `ticket`:  
-    * `ID` = 0, `fileURI` e' null.
-    * `title, date, amount` possono essere null.
+
+* `ID` = 0, `fileURI` e' null.
+* `title, date, amount` possono essere null.
+
 ```
 void getTicket(@NonNull OcrResult result, @NonNull OnTicketReadyListener ticketCallback);
 ```
