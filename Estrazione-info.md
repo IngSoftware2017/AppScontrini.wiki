@@ -14,8 +14,8 @@ textView.post(new Runnable() {
 ```
 ## Metodi
 ### Aggiungi Foto
-Aggiungi un frame dello scontrino alla queue per l'elaborazione.
-**Precondizioni:** frame deve essere una Bitmap non nulla almeno 1x1 pixel.
+Aggiungi un frame dello scontrino alla queue per l'elaborazione.  
+**Precondizioni:** frame deve essere una Bitmap non nulla almeno 1x1 pixel.  
 **Postcondizioni:** nessuna.
 ```
 void addFrame(@NonNull Bitmap frame);
