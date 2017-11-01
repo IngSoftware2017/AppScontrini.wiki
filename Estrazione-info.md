@@ -15,20 +15,26 @@ textView.post(new Runnable() {
 ## Metodi
 ### Aggiungi Foto
 Aggiungi un frame dello scontrino alla queue per l'elaborazione.  
-**Precondizioni:** frame deve essere una Bitmap non nulla almeno 1x1 pixel.  
+**Precondizioni:** `frame` deve essere una `Bitmap` non nulla almeno 1x1 pixel.  
 **Postcondizioni:** nessuna.
 ```
 void addFrame(@NonNull Bitmap frame);
 ```
 
 ### Ritorno informazioni estratte
-Ottieni l'oggetto [[OcrResult]] a partire da tutti i frame aggiunti precedentemente a questa chiamata e sucessivi all'ultima chiamata di `getOcrResults`.
+Ottieni l'oggetto [[OcrResult]] a partire da tutti i frame aggiunti precedentemente a questa chiamata e sucessivi all'ultima chiamata di `getOcrResults`.  
+**Precondizioni:** `resultCallback` non deve essere null.  
+**Postcondizioni:** il parametro `result` di `OnOcrResultReadyListener.onOcrResultReady` non e' null e `result.blockList` non e' null.
 ```
 void getOcrResult(@NonNull OnOcrResultReadyListener resultCallback);
 ```
 
 ### Richiedi scontrino
-Ottieni un [[Ticket]] a partire dai dati contenuti in `result`.
+Ottieni un [[Ticket]] a partire dai dati contenuti in `result`.  
+**Precondizioni:** `result`, `ticketCallback` non devono essere null.  
+**Postcondizioni:** il parametro `ticket` di `OnTicketReadyListener.onTicketReady` non e' null e di `ticket`:  
+    * `ID` = 0, `fileURI` e' null.
+    * `title, date, amount` possono essere null.
 ```
 void getTicket(@NonNull OcrResult result, @NonNull OnTicketReadyListener ticketCallback);
 ```
