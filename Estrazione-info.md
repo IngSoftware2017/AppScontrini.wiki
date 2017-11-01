@@ -59,6 +59,6 @@ public interface OnTicketReadyListener
 }
 ```
 
-### Condizioni componente
+## Condizioni componente
 **Precondizioni:** chiamate metodi nell'ordine: n volte `addFrame` (n>=1), `getOcrResult`.
 **Postcondizioni:** del `OnOcrResultReadyListener`, viene chiamato il metodo `onOcrResultReady` (dopo un tempo non precisato).
