@@ -15,6 +15,8 @@ textView.post(new Runnable() {
 ## Metodi
 ### Aggiungi Foto
 Aggiungi un frame dello scontrino alla queue per l'elaborazione.
+**Precondizioni:** frame deve essere una Bitmap non nulla almeno 1x1 pixel.
+**Postcondizioni:** nessuna.
 ```
 void addFrame(@NonNull Bitmap frame);
 ```
@@ -48,3 +50,7 @@ public interface OnTicketReadyListener
     void onTicketReady(@NonNull Ticket ticket);
 }
 ```
+
+### Condizioni componente
+**Precondizioni:** chiamate metodi nell'ordine: n volte addFrame (n>=1), getOcrResult.
+**Postcondizioni:** del OnOcrResultReadyListener, viene chiamato il metodo onOcrResultReady (dopo un tempo non precisato).
