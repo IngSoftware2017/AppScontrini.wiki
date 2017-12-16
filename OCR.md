@@ -28,5 +28,5 @@ dependencies {
 </code></pre>
 
 ## Classes
-* [[ImagePreprocessor]]
-* [[OcrManager]]
+* [ImagePreprocessor](https://ingsoftware2017.github.io/AppScontrini/ocr/com/ing/software/ocr/ImagePreprocessor.html)
+* [OcrManager](https://ingsoftware2017.github.io/AppScontrini/ocr/com/ing/software/ocr/OcrManager.html)
