@@ -22,9 +22,11 @@ Then add this to build.gradle of your module:
 dependencies {
     ...
 
-    <b>api project(':common')</b>
+    <b>implementation project(':common')</b>
 }
 </code></pre>
+**Note: This module adds [this library](https://github.com/aNNiMON/Lightweight-Stream-API) as a polyfill for Java 8 streams.
+
 ## Classes
 * [[Ticket]]
 * [[Reflect]]
