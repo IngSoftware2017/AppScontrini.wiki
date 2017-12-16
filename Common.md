@@ -1,4 +1,4 @@
-This module contains general purpose utilities.
+This module contains general purpose utilities.  
 To be able to use this module add to build.gradle of your project:
 <pre><code>allprojects {
     repositories {
