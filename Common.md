@@ -25,7 +25,7 @@ dependencies {
     <b>implementation project(':common')</b>
 }
 </code></pre>
-**Note: This module adds [this library](https://github.com/aNNiMON/Lightweight-Stream-API) as a polyfill for Java 8 streams.
+**Note: This module adds [this library](https://github.com/aNNiMON/Lightweight-Stream-API) as a polyfill for Java 8 streams.**
 
 ## Classes
 * [[Ticket]]
