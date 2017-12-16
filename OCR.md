@@ -1,16 +1,5 @@
 This module contains image analysis and manipulation related classes.  
 To be able to use this module, first import the [[Common]] module.  
-Then add to build.gradle of your project:
-<pre><code>allprojects {
-    repositories {
-        ...
-
-        <b>maven {
-            url 'https://dl.bintray.com/zarik5/ing-software/'
-        }</b>
-    }
-}
-</code></pre>
 Then add this to build.gradle of your module:
 <pre><code>android {
     ...
