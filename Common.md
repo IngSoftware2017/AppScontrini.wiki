@@ -28,10 +28,10 @@ dependencies {
 **Note: This module adds [this library](https://github.com/aNNiMON/Lightweight-Stream-API) as a polyfill for Java 8 streams.**
 
 ## Classes
-* [[Ticket]]
-* [[Reflect]]
-* [[Ref]]
-* [[CompPair]]
-* [[Podium]]
+* [Ticket](https://ingsoftware2017.github.io/AppScontrini/common/com/ing/software/common/Ticket.html)
+* [Reflect](https://ingsoftware2017.github.io/AppScontrini/common/com/ing/software/common/Reflect.html)
+* [Ref](https://ingsoftware2017.github.io/AppScontrini/common/com/ing/software/common/Ref.html)
+* [CompPair](https://ingsoftware2017.github.io/AppScontrini/common/com/ing/software/common/CompPair.html)
+* [Podium](https://ingsoftware2017.github.io/AppScontrini/common/com/ing/software/common/Podium.html)
 ## Enum
-* [[TicketError]]
+* [TicketError](https://ingsoftware2017.github.io/AppScontrini/common/com/ing/software/common/TicketError.html)
