@@ -1,10 +1,9 @@
 This module contains general purpose utilities.
 To be able to use this module add to build.gradle of your project:
-<pre><code>
-allprojects {
+<pre><code>allprojects {
     repositories {
-        google()
-        jcenter()
+        ...
+
         <b>maven {
             url 'https://dl.bintray.com/zarik5/ing-software/'
         }</b>
@@ -12,8 +11,7 @@ allprojects {
 }
 </code></pre>
 Then add this to build.gradle of your module:
-<pre><code>
-android {
+<pre><code>android {
     ...
 
     <b>compileOptions {
