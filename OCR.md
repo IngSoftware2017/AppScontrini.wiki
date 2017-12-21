@@ -1,7 +1,13 @@
+## Installation
 This module contains image analysis and manipulation related classes.  
 To be able to use this module, first import the [[Common]] module.  
 Then add this to build.gradle of your module:
 <pre><code>android {
+    ...
+    defaultConfig {
+        <b>minSdkVersion 19</b>
+        targetSdkVersion 26
+    }
     ...
 
     <b>compileOptions {
