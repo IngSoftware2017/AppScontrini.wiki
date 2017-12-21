@@ -13,6 +13,12 @@ To be able to use this module add to build.gradle of your project:
 Then add this to build.gradle of your module:
 <pre><code>android {
     ...
+    defaultConfig {
+        ...
+        <b>minSdkVersion 19</b>
+        ...
+    }
+    ...
 
     <b>compileOptions {
         sourceCompatibility JavaVersion.VERSION_1_8
@@ -33,5 +39,6 @@ dependencies {
 * [Ref](https://ingsoftware2017.github.io/AppScontrini/common/com/ing/software/common/Ref.html)
 * [CompPair](https://ingsoftware2017.github.io/AppScontrini/common/com/ing/software/common/CompPair.html)
 * [Podium](https://ingsoftware2017.github.io/AppScontrini/common/com/ing/software/common/Podium.html)
+* [Swap](https://ingsoftware2017.github.io/AppScontrini/common/com/ing/software/common/Swap.html)
 ## Enum
 * [TicketError](https://ingsoftware2017.github.io/AppScontrini/common/com/ing/software/common/TicketError.html)
