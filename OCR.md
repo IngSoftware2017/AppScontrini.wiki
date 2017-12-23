@@ -27,19 +27,22 @@ dependencies {
 
 ``` java
 OcrManager ocrManager = new OcrManager();
+//Initialize the OcrManager
 while (ocrManager.initialize(this) != 0) { // 'this' is the context
        try {
+           //On first run vision library will be downloaded
            Toast.makeText(this, "Downloading library...", Toast.LENGTH_LONG).show();
            Thread.sleep(2000);
        } catch (InterruptedException e) {
            e.printStackTrace();
        }
 }
-Bitmap bitmap = Bitmap.createBitmap(100, 100, Bitmap.Config.ARGB_8888);
+Bitmap bitmap = Bitmap.createBitmap(100, 100, Bitmap.Config.ARGB_8888); //this is only a test bitmap
+//Here you pass your bitmap to the ImagePreProcessor
 ImagePreprocessor preproc = new ImagePreprocessor(bitmap);
                     preproc.findTicket(false, err -> {                       
                         ocrAnalyzer.getTicket(preproc, result -> {
-                            //here you can access result.amount
+                            //here you can access result.amount or other fields of the result object
                         });
                     });
 //When you are done, call ocrManager.release()
