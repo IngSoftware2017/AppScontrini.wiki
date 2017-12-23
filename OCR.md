@@ -23,6 +23,29 @@ dependencies {
 }
 </code></pre>
 
+## Usage
+
+``` java
+OcrManager ocrManager = new OcrManager();
+while (ocrManager.initialize(this) != 0) { // 'this' is the context
+       try {
+           Toast.makeText(this, "Downloading library...", Toast.LENGTH_LONG).show();
+           Thread.sleep(2000);
+       } catch (InterruptedException e) {
+           e.printStackTrace();
+       }
+}
+Bitmap bitmap = Bitmap.createBitmap(100, 100, Bitmap.Config.ARGB_8888);
+ImagePreprocessor preproc = new ImagePreprocessor(bitmap);
+                    preproc.findTicket(false, err -> {                       
+                        ocrAnalyzer.getTicket(preproc, result -> {
+                            //here you can access result.amount
+                        });
+                    });
+//When you are done, call ocrManager.release()
+```
+If you see an error (in debug) stating that you need to ```startOcrEngine first ``` you did not initialize the manager properly.
+
 ## Classes
 * [ImagePreprocessor](https://ingsoftware2017.github.io/AppScontrini/ocr/com/ing/software/ocr/ImagePreprocessor.html)
 * [OcrManager](https://ingsoftware2017.github.io/AppScontrini/ocr/com/ing/software/ocr/OcrManager.html)
