@@ -26,8 +26,11 @@ dependencies {
 ## Usage
 
 ``` java
-OcrManager ocrManager = new OcrManager();
-//Initialize the OcrManager
+// Add instance field
+OcrManager ocrManager;
+
+// Inside onCreate()
+ocrManager = new OcrManager();
 while (ocrManager.initialize(this) != 0) { // 'this' is the context
        try {
            //On first run vision library will be downloaded
@@ -37,17 +40,22 @@ while (ocrManager.initialize(this) != 0) { // 'this' is the context
            e.printStackTrace();
        }
 }
-Bitmap bitmap = Bitmap.createBitmap(100, 100, Bitmap.Config.ARGB_8888); //this is only a test bitmap
-//Here you pass your bitmap to the ImagePreProcessor
+
+// When you get a bitmap
 ImagePreprocessor preproc = new ImagePreprocessor(bitmap);
-                    preproc.findTicket(false, err -> {                       
-                        ocrAnalyzer.getTicket(preproc, result -> {
-                            //here you can access result.amount or other fields of the result object
-                        });
-                    });
-//When you are done, call ocrManager.release()
+preproc.findTicket(false, errs -> {
+    // handle here all errors inside errs.
+
+    ocrAnalyzer.getTicket(preproc, result -> {
+        //here you can access result.amount or other fields of the result object
+    });
+});
+
+// Inside onDestroy()
+ocrManager.release();
 ```
-If you see an error (in debug) stating that you need to ```startOcrEngine first ``` you did not initialize the manager properly.
+If you see an error (in debug) stating that you need to ```startOcrEngine first ``` you did not initialize the manager properly.  
+All the usage cases of ImagePreprocessor are listed in the documentation below.
 
 ## Classes
 * [ImagePreprocessor](https://ingsoftware2017.github.io/AppScontrini/ocr/com/ing/software/ocr/ImagePreprocessor.html)
