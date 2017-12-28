@@ -46,7 +46,7 @@ ImagePreprocessor preproc = new ImagePreprocessor(bitmap);
 preproc.findTicket(false, errs -> {
     // handle here all errors inside errs.
 
-    ocrAnalyzer.getTicket(preproc, result -> {
+    ocrManager.getTicket(preproc, result -> {
         //here you can access result.amount or other fields of the result object
     });
 });
