@@ -43,6 +43,6 @@ dependencies {
 * [CompPair](https://ingsoftware2017.github.io/AppScontrini/common/com/ing/software/common/CompPair.html)
 * [Podium](https://ingsoftware2017.github.io/AppScontrini/common/com/ing/software/common/Podium.html)
 * [Swap](https://ingsoftware2017.github.io/AppScontrini/common/com/ing/software/common/Swap.html)
-* [ErrorHandler](https://ingsoftware2017.github.io/AppScontrini/common/com/ing/software/common/ErrorHandler.html)
+* [ExceptionHandler](https://ingsoftware2017.github.io/AppScontrini/common/com/ing/software/common/ExceptionHandler.html)
 ## Enum
 * [TicketError](https://ingsoftware2017.github.io/AppScontrini/common/com/ing/software/common/TicketError.html)
