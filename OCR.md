@@ -41,22 +41,24 @@ while (ocrManager.initialize(this) != 0) { // 'this' is the context
        }
 }
 
-// When you get a bitmap
-ImagePreprocessor preproc = new ImagePreprocessor(bitmap);
-preproc.findTicket(false, errs -> {
-    // handle here all errors inside errs.
 
-    ocrManager.getTicket(preproc, result -> {
-        //here you can access result.amount or other fields of the result object
-    });
+// When you get a bitmap
+ImageProcessor imgProc = new ImageProcessor(bitmap);
+
+// OCR synchronous version:
+Ticket result = ocrManager.getTicket(imgProc); // todo: handle result.errors
+
+// OCR asynchronous version:
+ocrManager.getTicket(imgProc, result -> {
+    //here you can access result.amount or other fields of the result object
 });
 
 // Inside onDestroy()
 ocrManager.release();
 ```
 If you see an error (in debug) stating that you need to ```startOcrEngine first ``` you did not initialize the manager properly.  
-All the usage cases of ImagePreprocessor are listed in the documentation below.
+All the usage cases of ImageProcessor are listed in the documentation below.
 
 ## Classes
-* [ImagePreprocessor](https://ingsoftware2017.github.io/AppScontrini/ocr/com/ing/software/ocr/ImagePreprocessor.html)
+* [ImageProcessor](https://ingsoftware2017.github.io/AppScontrini/ocr/com/ing/software/ocr/ImageProcessor.html)
 * [OcrManager](https://ingsoftware2017.github.io/AppScontrini/ocr/com/ing/software/ocr/OcrManager.html)
