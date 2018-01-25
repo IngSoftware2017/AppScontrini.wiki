@@ -62,6 +62,7 @@ All the usage cases of ImageProcessor are listed in the documentation below.
 ## Classes
 * [ImageProcessor](https://ingsoftware2017.github.io/AppScontrini/ocr/com/ing/software/ocr/ImageProcessor.html)
 * [OcrManager](https://ingsoftware2017.github.io/AppScontrini/ocr/com/ing/software/ocr/OcrManager.html)
+* [OcrTicket](https://ingsoftware2017.github.io/AppScontrini/ocr/com/ing/software/ocr/OcrTicket.html)
 
 ## Enums
 * [IPError](https://ingsoftware2017.github.io/AppScontrini/ocr/com/ing/software/ocr/IPError.html)
