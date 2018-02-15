@@ -43,3 +43,4 @@ dependencies {
 * [Reflect](https://ingsoftware2017.github.io/AppScontrini/common/com/ing/software/common/Reflect.html)
 * [Scored](https://ingsoftware2017.github.io/AppScontrini/common/com/ing/software/common/Scored.html)
 * [Swap](https://ingsoftware2017.github.io/AppScontrini/common/com/ing/software/common/Swap.html)
+* [Triple](https://ingsoftware2017.github.io/AppScontrini/common/com/ing/software/common/Triple.html)
