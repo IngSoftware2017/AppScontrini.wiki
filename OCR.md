@@ -46,10 +46,10 @@ while (ocrManager.initialize(this) != 0) { // 'this' is the context
 ImageProcessor imgProc = new ImageProcessor(bitmap);
 
 // OCR synchronous version:
-Ticket result = ocrManager.getTicket(imgProc); // todo: handle result.errors
+Ticket result = ocrManager.getTicket(imgProc, OcrOptions.getDefault()); // todo: handle result.errors
 
 // OCR asynchronous version:
-ocrManager.getTicket(imgProc, result -> {
+ocrManager.getTicket(imgProc, OcrOptions.getDefault(), result -> {
     //here you can access result.amount or other fields of the result object
 });
 
@@ -62,6 +62,7 @@ All the usage cases of ImageProcessor are listed in the documentation below.
 ## Classes
 * [ImageProcessor](https://ingsoftware2017.github.io/AppScontrini/ocr/com/ing/software/ocr/ImageProcessor.html)
 * [OcrManager](https://ingsoftware2017.github.io/AppScontrini/ocr/com/ing/software/ocr/OcrManager.html)
+* [OcrOptions](https://ingsoftware2017.github.io/AppScontrini/ocr/com/ing/software/ocr/OcrOptions.html)
 * [OcrTicket](https://ingsoftware2017.github.io/AppScontrini/ocr/com/ing/software/ocr/OcrTicket.html)
 
 ## Enums
